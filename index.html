@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Holographic</title>
+  <style>
+    body { background: #0f0f0f; height: 100vh; margin: 0; display: flex; justify-content: center; align-items: center; perspective: 1000px; }
+    .holo { width: 300px; height: 180px; background: linear-gradient(45deg, #ff00ff, #00ffff, #ffff00, #00ff00); background-size: 400%; padding: 3px; border-radius: 20px; animation: holo 8s linear infinite; }
+    .inner { background: #111; border-radius: 17px; height: 100%; display: flex; justify-content: center; align-items: center; color: white; font-weight: bold; }
+    @keyframes holo { 0% { background-position: 0% 50%; } 100% { background-position: 100% 50%; } }
+  </style>
+</head>
+<body>
+  <div class="holo"><div class="inner">Holographic Card</div></div>
+</body>
+</html>
